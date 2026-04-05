@@ -1,0 +1,22 @@
+# Model weights and checkpoints
+grpo_outputs/
+checkpoints/
+
+# Archives
+*.zip
+
+# Gradio cache
+.gradio/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,50 @@
+{
+  "checkpoint": "./grpo_outputs/checkpoints/best",
+  "eval_samples": 500,
+  "gsm8k": {
+    "accuracy": 0.14,
+    "correct": 70,
+    "total": 500,
+    "baseline_accuracy": 0.13,
+    "delta": 0.010000000000000009,
+    "examples": [
+      {
+        "question": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fre",
+        "gold": "18",
+        "predicted": ".",
+        "correct": false,
+        "output": " Step 1: Calculate the total number of eggs laid by the ducks in a day.\nJanet's ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs eaten in a day.\nJanet eats 3 eggs for breakfast and bakes 4 muffins, so she eats 3 + 4 = 7 eggs in a day.\n\nStep 3: Calculate the total number of eggs"
+      },
+      {
+        "question": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+        "gold": "3",
+        "predicted": "end solution show steps ###",
+        "correct": false,
+        "output": " Step 1: Identify the given information.\n- The robe requires 2 bolts of blue fiber.\n- The robe also requires half as much white fiber as blue fiber.\n\nStep 2: Calculate the amount of white fiber needed for the robe.\nSince the robe requires half as much white fiber as blue fiber, we can calculate this"
+      },
+      {
+        "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+        "gold": "70000",
+        "predicted": "1300",
+        "correct": false,
+        "output": " Step 1: Calculate the total cost of the house.\nTotal cost = Cost of house + Cost of repairs\nStep 2: Calculate the increase in value of the house.\nIncrease in value = Total cost * (increase percentage / 100)\nStep 3: Calculate the new value of the house.\nNew value = Original value + Increase in value"
+      },
+      {
+        "question": "James decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  How many total meters does he run a week?",
+        "gold": "540",
+        "predicted": "end solution",
+        "correct": false,
+        "output": " Step 1: First, we need to calculate how many meters James runs in one session.\nStep 2: We know that James runs 60 meters in each sprint and he runs 3 sprints per day. So, let's multiply these two numbers together:\n60 meters/sprint * 3 sprints/day = 180 meters/day\n\nStep 3: Now, we need to find out h"
+      },
+      {
+        "question": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives the chickens their feed in three separate",
+        "gold": "20",
+        "predicted": ".",
+        "correct": false,
+        "output": " Step 1: Calculate the total amount of feed needed for all the chickens.\nWendi needs to feed 3 cups of feed per chicken per day, so for 20 chickens, she needs 3 * 20 = 60 cups of feed in total.\n\nStep 2: Calculate the total amount of feed given in the morning and afternoon.\nIn the morning, she gives "
+      }
+    ]
+  },
+  "final_kl": 0.003702250282896875,
+  "training_time_minutes": 0
+}
